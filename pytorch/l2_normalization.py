@@ -34,12 +34,13 @@ def normalize_embeddings(sentence_embeddings: torch.Tensor) -> torch.Tensor:
     normalized = sentence_embeddings / vec_len
     return normalized
 
-sentence_embeddings = torch.tensor([
-    [3.0, 4.0],
-    [0.0, 5.0],
-    [8.0, 6.0],
-    [-3.0, 4.0]
-])
-result = normalize_embeddings(sentence_embeddings)
-print(result)
-print(result.shape)
+if __name__ == "__main__":
+    sentence_embeddings = torch.tensor([
+        [3.0, 4.0],
+        [0.0, 5.0],
+        [8.0, 6.0],
+        [-3.0, 4.0]
+    ])
+    result = normalize_embeddings(sentence_embeddings)
+    print(result)
+    print(result.shape)
